@@ -1,0 +1,5 @@
+DB_HOST = "192.168.1.20"
+DB_PORT = 5432
+DB_NAME = "SVP_SUPRALIVE"
+DB_USER = "postgres"
+DB_PASSWORD = "admin"
